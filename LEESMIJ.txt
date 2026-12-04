@@ -1,0 +1,49 @@
+KAARTSPEL
+=========
+
+Een spel met kaarten uit 6 dekken. Je trekt een kaart van de soort Gesprek,
+Uitdaging of Aanraken. Het spel begint op level 1 en je kan het level
+verhogen tot 4. Er verschijnen enkel kaarten van het gekozen level.
+
+SPELEN
+------
+1. Open de app en kies een dek (Spelen).
+2. Tik onderaan op Gesprek, Uitdaging of Aanraken. Er komt een willekeurige
+   kaart bovenop de stapel. Een kaart die al getrokken is, komt niet terug.
+3. Eerdere kaarten blijven onder de nieuwe liggen. Tik erop om ze te lezen.
+4. Bovenaan: "Level" verhoogt het level (maximaal 4), "Nieuw" start een nieuw
+   spel (alle kaarten terug in de stapel, terug level 1).
+5. Je voortgang wordt bewaard op je telefoon.
+
+EIGEN KAARTEN UPLOADEN
+----------------------
+Maak per dek een Excel- (.xlsx) of CSV-bestand met deze kolommen op de
+eerste rij:
+
+   titel | tekst | level | type
+
+- titel: de naam van het dek (op elke rij hetzelfde, enkel de eerste telt)
+- tekst: wat er op de kaart staat
+- level: 1, 2, 3 of 4
+- type: gesprek, uitdaging of aanraken
+
+Zie sjabloon.csv voor een voorbeeld. Tik bij een dek op "Dek uploaden" of
+"Ander bestand". Rijen met een fout worden overgeslagen en de app zegt welke.
+Een upload vervangt enkel dat ene dek en blijft op dat toestel staan.
+Met "Standaard" zet je het meegeleverde dek terug.
+
+De meegeleverde dekken staan in de map decks (dek1.csv tot dek6.csv). Wil je
+dat jouw kaarten voor iedereen in de app zitten, vervang dan die bestanden.
+
+PUBLICEREN OP GITHUB (zodat je op je telefoon een link opent)
+-------------------------------------------------------------
+1. Maak een repository op GitHub en zet de inhoud van deze map erin.
+2. Ga in de repository naar Settings > Pages en kies de hoofdmap van de
+   branch "main".
+3. Na een minuut staat de app op https://<gebruikersnaam>.github.io/<repo>/
+4. Open de link op je telefoon en kies "Toevoegen aan startscherm".
+
+Let op: een GitHub Pages-site is openbaar. Ook de meegeleverde kaarten in de
+map decks zijn dan voor iedereen met de link leesbaar. Gevoelige kaarten
+upload je daarom liever rechtstreeks in de app op je telefoon: die blijven
+op het toestel.

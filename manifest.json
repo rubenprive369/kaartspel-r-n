@@ -1,0 +1,11 @@
+{
+  "name": "Kaartspel",
+  "short_name": "Kaartspel",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#150816",
+  "theme_color": "#1a0a1f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
